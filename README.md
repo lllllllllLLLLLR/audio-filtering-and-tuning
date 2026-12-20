@@ -1,8 +1,8 @@
-# Signal Processing
+# Digital filters and a guitar tuner
 
-Experiments for the **Signal Processing** : FIR/IIR filters, image filtering, and a guitar tuner, with real audio data.
+How can a recording reveal whether a string is in tune? The audio experiments connect filtering and frequency analysis to guitar tuning. A second set of examples explores filtering in images.
 
-## Highlights
+## What’s inside
 
 - **Lab 3** (`XuanruDai_RanLu_Lab3.ipynb`) & **Lab 4** (`RanLu_XuanruDai_Lab4.ipynb`) — covering digital filtering with FIR/IIR delays.
 - **Task 1 — FIR delay** (`task1_fir_delay.ipynb`) — FIR filter design & signal delay.
