@@ -1,6 +1,18 @@
-# Digital filters and a guitar tuner
+# Digital Filters and Guitar Tuning
 
 How can a recording reveal whether a string is in tune? The audio experiments connect filtering and frequency analysis to guitar tuning. A second set of examples explores filtering in images.
+
+[Open the tuning notebook](guitar_tuner_analysis.ipynb) · [Project index](https://github.com/lllllllllLLLLLR/lllllllllLLLLLR#projects-by-research-area) · October 2026 GitHub archive
+
+![Feedback gains below, at and above one produce decaying, constant and growing echoes.](docs/figures/echo.png)
+
+_Feedback gains below, at and above one produce decaying, constant and growing echoes._ [Notebook · cell 16](task2_iir_delay.ipynb)
+
+## What to check
+
+A strong second harmonic can push a peak-based estimate up an octave. A 220 Hz tone with a stronger 440 Hz harmonic makes a useful test signal.
+
+Open the tuning notebook for pitch analysis. The feedback experiment linked under the plot uses synthetic echoes.
 
 ## What’s inside
 
